@@ -7,7 +7,7 @@ inputs:
     required: false
 runs:
   using: 'docker'
-  image: 'docker://41772ki/danger-swiftlint:6.4@sha256:c23bb7c31f726d4d3795bdcdb952e922d460fb3097bc5f7b38854e00f3e7c9c9'
+  image: 'docker://41772ki/danger-swiftlint:6.4@sha256:2b867a256cfa54c5df2e834d0a7e12dc78b55028b1c3e8ab0dc1943b47a9c2a0'
 branding:
   icon: 'alert-circle'
   color: 'purple'
